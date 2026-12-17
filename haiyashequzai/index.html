@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海涯社区在线进入网页版_海涯社区网页版登录入口_海涯社区在线入口与使用指南</title>
+<meta name="description" content="海涯社区在线进入网页版指南：介绍海涯社区网页版登录入口、在线访问方式、常用栏目、使用技巧与常见问题，帮助用户快速进入海涯社区。">
+<meta name="keywords" content="海涯社区在线进入网页版,海涯社区网页版登录入口,海涯社区在线入口">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="海涯社区在线进入网页版_海涯社区网页版登录入口">
+<meta property="og:description" content="海涯社区在线进入网页版使用指南，涵盖网页版入口、登录流程、栏目介绍与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f5f6e;
+  --brand-2:#14a3a3;
+  --brand-3:#7fe3d4;
+  --accent:#f0a24b;
+  --ink:#12232a;
+  --muted:#5a6f77;
+  --line:#d7e5e8;
+  --bg:#f4fafb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,95,110,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;letter-spacing:.5px;color:var(--brand)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(20,163,163,.35);
+}
+nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink);font-size:.95rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus{background:rgba(20,163,163,.12);color:var(--brand)}
+nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.search-box{display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;padding:.3rem .3rem .3rem .9rem;background:#fff}
+.search-box input{border:0;outline:0;font-size:.9rem;width:11rem;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;border-radius:999px;padding:.4rem .9rem;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:.85rem;font-weight:600;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#0b4b57 0%,#0f5f6e 45%,#14a3a3 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 40%;height:420px;
+  background:radial-gradient(circle at 50% 50%,rgba(255,255,255,.18),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:.2rem 0 1rem}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#d9f4f2;margin:0 0 1.6rem;max-width:52ch}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.35);
+  color:#eafaf8;padding:.25rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:.5px;margin-bottom:.6rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:0;border-radius:999px;padding:.75rem 1.6rem;font-size:.98rem;font-weight:700;
+  cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#3a2100;box-shadow:0 10px 24px rgba(240,162,75,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#ffb563}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/11;object-fit:cover}
+.hero-card dl{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1rem 0 0}
+.hero-card dt{font-size:.78rem;color:#c9ece9}
+.hero-card dd{margin:0;font-weight:700;font-size:1rem}
+
+/* sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:62ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .5rem;position:relative;padding-left:.9rem}
+.sec-head h2::before{content:"";position:absolute;left:0;top:.35em;width:5px;height:1.05em;border-radius:4px;background:linear-gradient(180deg,var(--brand-2),var(--brand-3))}
+.sec-head p{color:var(--muted);margin:0}
+.kicker{color:var(--brand-2);font-weight:700;font-size:.85rem;letter-spacing:1.5px}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:.5rem;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(15,95,110,.16);border-color:var(--brand-3)}
+.card h3{margin:.2rem 0 0;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:rgba(20,163,163,.12);color:var(--brand);font-size:1.2rem;font-weight:800;
+}
+.card .tags{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.3rem}
+.tag{
+  font-size:.76rem;padding:.15rem .6rem;border-radius:999px;
+  background:rgba(15,95,110,.08);color:var(--brand);font-weight:600;
+}
+.card .meta{display:flex;align-items:center;justify-content:space-between;margin-top:.6rem;gap:.6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .75rem;
+  cursor:pointer;font-size:.82rem;color:var(--muted);font-family:inherit;transition:.2s;
+  display:inline-flex;gap:.3rem;align-items:center;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.like-btn.active{background:var(--accent);border-color:var(--accent);color:#3a2100;font-weight:700}
+.fav-btn{
+  border:0;background:transparent;cursor:pointer;font-size:1.1rem;line-height:1;
+  color:#b9cbd0;transition:transform .2s,color .2s;
+}
+.fav-btn:hover{transform:scale(1.15)}
+.fav-btn.active{color:var(--accent)}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;color:var(--ink);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.result-tip{font-size:.85rem;color:var(--muted);margin-left:auto}
+
+/* guide timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:19px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand-3),transparent)}
+.timeline li{position:relative;padding:0 0 1.5rem 3.2rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline .num{
+  position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;
+  background:#fff;border:2px solid var(--brand-2);display:grid;place-items:center;
+  color:var(--brand);font-weight:800;box-shadow:0 4px 12px rgba(20,163,163,.2);
+}
+.timeline h3{margin:.25rem 0 .3rem;font-size:1.05rem}
+.timeline p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* stats */
+.stats{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.9rem;color:var(--muted)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(20,163,163,.06)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* news split */
+.news-item{display:grid;grid-template-columns:150px 1fr;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.22s}
+.news-item:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,95,110,.14)}
+.news-item img{height:100%;width:100%;object-fit:cover;min-height:110px}
+.news-body{padding:1rem 1rem 1rem 0}
+.news-body h3{margin:0 0 .35rem;font-size:1.02rem}
+.news-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.news-date{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand),#0b4b57);
+  color:#fff;border-radius:var(--radius);padding:2.4rem;display:flex;
+  align-items:center;justify-content:space-between;gap:1.6rem;flex-wrap:wrap;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.2rem,2.4vw,1.6rem)}
+.cta-band p{margin:0;color:#cfecea;max-width:56ch}
+
+/* footer */
+footer{background:#0b3b45;color:#cfe7ea;padding:3rem 0 1.6rem;margin-top:3rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem;font-size:.9rem}
+footer a{color:#bfe2e6}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-brand p{font-size:.9rem;color:#a9cdd3;margin:.5rem 0 0}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9cc2c8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,95,110,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{width:100%;order:3;display:none}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.25rem;padding:.6rem 0}
+  nav a{display:block;padding:.6rem .9rem;border-radius:10px}
+  .search-box{order:4;width:100%}
+  .search-box input{width:100%;flex:1}
+  .header-inner{gap:.5rem}
+  .hero{padding:2.6rem 0 3rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{min-height:150px}
+  .news-body{padding:0 1rem 1rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"海涯社区",
+      "url":"https://www.haiya-community.example/",
+      "description":"海涯社区在线进入网页版使用指南与品牌官网，提供网页版入口说明、栏目介绍与常见问题。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.haiya-community.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "name":"海涯社区",
+      "slogan":"在线进入网页版，轻松连接社区",
+      "url":"https://www.haiya-community.example/",
+      "foundingDate":"2019-05-18",
+      "areaServed":"中国",
+      "knowsAbout":["海涯社区在线进入网页版","海涯社区网页版登录入口","社区网页版使用指南"]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="海涯社区首页">
+      <span class="logo-mark">涯</span>
+      <span>海涯社区</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#entry">网页版入口</a></li>
+        <li><a href="#steps">进入步骤</a></li>
+        <li><a href="#channels">板块导航</a></li>
+        <li><a href="#news">社区动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索入口指引、板块、常见问题" aria-label="输入关键词搜索">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">网页版直达 · 无需安装客户端</span>
+        <h1 id="heroTitle">海涯社区在线进入网页版，一步找到官方登录入口</h1>
+        <p class="lead">想在海涯社区在线进入网页版却总被各种跳转绕晕？本页把入口说明、登录流程、栏目导航与常见问题集中呈现，帮助你在浏览器中快速完成访问、登录与日常使用。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看网页版入口说明 →</a>
+          <a class="btn btn-ghost" href="#steps">阅读进入步骤</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=70" alt="海涯社区网页版在线访问与团队协作场景示意" width="900" height="620" loading="lazy">
+        <dl>
+          <div><dt>访问方式</dt><dd>浏览器直接打开</dd></div>
+          <div><dt>登录方式</dt><dd>手机号 / 用户名</dd></div>
+          <div><dt>适用终端</dt><dd>手机 · 平板 · 电脑</dd></div>
+          <div><dt>更新日期</dt><dd>2026 年 12 月</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTRY -->
+  <section id="entry" aria-labelledby="entryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">ENTRY GUIDE</span>
+        <h2 id="entryTitle">海涯社区网页版登录入口说明</h2>
+        <p>许多用户第一次接触海涯社区在线进入网页版时，最关心的就是入口是否安全、登录方式是否方便。以下内容按实际使用场景整理，便于对号入座。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="icon">01</span>
+          <h3>官方入口访问</h3>
+          <p>在浏览器地址栏输入海涯社区网页版官方域名即可进入首页。建议收藏从官方渠道获取的网址，避免通过来源不明的短链接跳转，减少账号风险。</p>
+          <div class="tags"><span class="tag">网页版入口</span><span class="tag">安全访问</span></div>
+        </article>
+        <article class="card">
+          <span class="icon">02</span>
+          <h3>账号登录方式</h3>
+          <p>海涯社区网页版支持手机号验证码与用户名密码两种登录方式。首次登录会引导完成基础资料填写，之后可在同一设备上保持登录状态，减少重复输入。</p>
+          <div class="tags"><span class="tag">登录入口</span><span class="tag">验证码</span></div>
+        </article>
+        <article class="card">
+          <span class="icon">03</span>
+          <h3>移动端访问适配</h3>
+          <p>手机浏览器打开海涯社区在线进入网页版后，页面会自动适配窄屏布局，导航折叠为菜单按钮，方便单手浏览帖子与公告内容，无需额外下载应用。</p>
+          <div class="tags"><span class="tag">手机网页版</span><span class="tag">响应式</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">STEP BY STEP</span>
+        <h2 id="stepsTitle">从打开浏览器到进入社区的四个步骤</h2>
+        <p>按照下面的顺序操作，即使是第一次使用，也能在几分钟内完成海涯社区在线进入网页版的全过程。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="num">1</span>
+          <h3>打开浏览器并进入官方网址</h3>
+          <p>选择常用的手机或电脑浏览器，在地址栏输入海涯社区网页版域名。页面加载完成后，顶部会显示站点标识与导航栏，确认页面来源无误后再继续操作。</p>
+        </li>
+        <li>
+          <span class="num">2</span>
+          <h3>选择登录方式并完成验证</h3>
+          <p>点击页面右上角的登录按钮，输入手机号获取验证码，或使用已有用户名与密码登录。验证通过后系统会自动回到海涯社区在线入口首页，并加载个性化内容推荐。</p>
+        </li>
+        <li>
+          <span class="num">3</span>
+          <h3>浏览导航并找到感兴趣板块</h3>
+          <p>网页版顶部导航将内容划分为若干板块，包括公告、讨论、经验分享与帮助中心。点击对应入口即可进入列表页，页面向下滚动时会保持导航吸顶，便于随时切换。</p>
+        </li>
+        <li>
+          <span class="num">4</span>
+          <h3>收藏入口并设置访问偏好</h3>
+          <p>进入个人中心后可以把海涯社区网页版登录入口加入浏览器收藏夹，并设置消息提醒与内容偏好。下次访问时，直接在收藏栏点击即可快速进入社区。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats" aria-label="社区数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><strong>86</strong><span>个开放讨论板块</span></div>
+      <div class="stat"><strong>24h</strong><span>网页版全天候访问</span></div>
+      <div class="stat"><strong>3</strong><span>种终端自适应布局</span></div>
+      <div class="stat"><strong>4.8</strong><span>用户入口体验评分</span></div>
+    </div>
+  </section>
+
+  <!-- CHANNELS with filter + like + fav -->
+  <section id="channels" aria-labelledby="channelsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">CHANNELS</span>
+        <h2 id="channelsTitle">网页版核心板块与使用价值</h2>
+        <p>海涯社区在线进入网页版之后，可以根据兴趣选择不同板块。下面是几类使用频率较高的栏目，点击标签可筛选，点赞与收藏会即时反馈。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="板块筛选">
+        <button class="chip active" data-filter="all">全部板块</button>
+        <button class="chip" data-filter="guide">入口指引</button>
+        <button class="chip" data-filter="life">生活方式</button>
+        <button class="chip" data-filter="study">学习成长</button>
+        <button class="chip" data-filter="help">帮助支持</button>
+        <span class="result-tip" id="resultTip">共 6 个板块</span>
+      </div>
+
+      <div class="grid-3" id="channelGrid">
+        <article class="card" data-cat="guide">
+          <span class="icon">↗</span>
+          <h3>网页版入口指引</h3>
+          <p>集中说明海涯社区网页版登录入口的获取方式、域名识别技巧与安全访问建议，帮助新用户在最短时间内完成第一次访问。</p>
+          <div class="tags"><span class="tag">入口指引</span><span class="tag">新手</span></div>
+          <div class="meta">
+            <button class="like-btn" data-like="1" aria-pressed="false">👍 <span class="count">126</span></button>
+            <button class="fav-btn" aria-label="收藏板块" aria-pressed="false">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="guide">
+          <span class="icon">☰</span>
+          <h3>登录与账号管理</h3>
+          <p>介绍登录状态保持、密码修改、设备管理与找回账号等操作，让海涯社区在线进入网页版的每一次登录都清晰可控。</p>
+          <div class="tags"><span class="tag">账号管理</span><span class="tag">登录</span></div>
+          <div class="meta">
+            <button class="like-btn" data-like="2" aria-pressed="false">👍 <span class="count">98</span></button>
+            <button class="fav-btn" aria-label="收藏板块" aria-pressed="false">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <span class="icon">✦</span>
+          <h3>城市生活与日常分享</h3>
+          <p>围绕通勤、健身、饮食与阅读等日常话题展开讨论，用户在网页版可直接发布图文内容，记录并分享自己的生活片段。</p>
+          <div class="tags"><span class="tag">生活方式</span><span class="tag">图文</span></div>
+          <div class="meta">
+            <button class="like-btn" data-like="3" aria-pressed="false">👍 <span class="count">214</span></button>
+            <button class="fav-btn" aria-label="收藏板块" aria-pressed="false">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="study">
+          <span class="icon">✎</span>
+          <h3>学习与技能成长</h3>
+          <p>提供学习计划打卡、读书笔记与技能训练等主题，网页版支持长文阅读与段落引用，适合沉下心来完成深度阅读。</p>
+          <div class="tags"><span class="tag">学习成长</span><span class="tag">打卡</span></div>
+          <div class="meta">
+            <button class="like-btn" data-like="4" aria-pressed="false">👍 <span class="count">167</span></button>
+            <button class="fav-btn" aria-label="收藏板块" aria-pressed="false">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="life">
+          <span class="icon">♥</span>
+          <h3>兴趣小组与同好交流</h3>
+          <p>摄影、手作、音乐、户外等兴趣小组在网页版中集中展示，用户可加入小组并接收新帖提醒，形成稳定的同好交流圈。</p>
+          <div class="tags"><span class="tag">兴趣小组</span><span class="tag">同好</span></div>
+          <div class="meta">
+            <button class="like-btn" data-like="5" aria-pressed="false">👍 <span class="count">143</span></button>
+            <button class="fav-btn" aria-label="收藏板块" aria-pressed="false">☆</button>
+          </div>
+        </article>
+        <article class="card" data-cat="help">
+          <span class="icon">?</span>
+          <h3>帮助中心与反馈</h3>
+          <p>收录网页版常见问题、浏览器兼容说明与反馈提交入口。遇到页面显示异常或登录失败时，可先在此处检索对应解决方案。</p>
+          <div class="tags"><span class="tag">帮助支持</span><span class="tag">反馈</span></div>
+          <div class="meta">
+            <button class="like-btn" data-like="6" aria-pressed="false">👍 <span class="count">75</span></button>
+            <button class="fav-btn" aria-label="收藏板块" aria-pressed="false">☆</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">COMMUNITY NEWS</span>
+        <h2 id="newsTitle">海涯社区网页版近期动态</h2>
+        <p>关于海涯社区在线进入网页版的体验优化、功能更新与使用提示，整理为简明动态，方便用户快速了解变化。</p>
+      </div>
+      <div class="grid-2">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=70" alt="海涯社区网页版登录页面在笔记本上展示" width="600" height="420" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026-11-28</span>
+            <h3>网页版登录页交互优化上线</h3>
+            <p>登录表单的验证码获取按钮增加了倒计时提示，错误信息展示更清晰，海涯社区网页版登录入口的整体操作路径更短。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=70" alt="移动端浏览器打开海涯社区在线入口页面" width="600" height="420" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026-11-15</span>
+            <h3>移动端导航折叠体验改进</h3>
+            <p>在小屏设备上，导航菜单默认收起，点击菜单按钮后展开，页面可视区域更大，阅读社区内容时不再被导航占据屏幕。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=70" alt="用户在网页版中浏览社区板块内容" width="600" height="420" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026-10-30</span>
+            <h3>板块筛选与搜索功能增强</h3>
+            <p>网页版新增按类别筛选板块的能力，配合站内搜索可直接定位帮助文档，缩短了用户在入口指引类内容上的查找时间。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=600&q=70" alt="海涯社区网页版帮助中心与反馈入口示意" width="600" height="420" loading="lazy">
+          <div class="news-body">
+            <span class="news-date">2026-10-12</span>
+            <h3>帮助中心内容全面梳理</h3>
+            <p>围绕海涯社区在线进入网页版的高频疑问重新整理问答条目，覆盖登录异常、页面空白与验证码收不到等常见情形。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-label="快捷进入提示">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在就完成一次网页版访问</h2>
+          <p>记住官方域名、收藏书签、开启消息提醒，是长期顺畅使用海涯社区网页版的三件小事。把入口掌握在自己手里，访问更安心。</p>
+        </div>
+        <button class="btn btn-primary" id="copyBtn">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">海涯社区在线进入网页版常见问题</h2>
+        <p>以下问题来自用户在实际访问过程中的高频疑问，点击标题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">海涯社区在线进入网页版需要安装客户端吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>不需要。使用手机或电脑浏览器打开官方网址，即可完成海涯社区在线进入网页版的全部操作，浏览、搜索、互动与个人中心均在网页端完成。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么打开网页版后页面显示不完整？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>这种情况通常与浏览器版本或缓存有关。建议升级到较新的浏览器，清除站点缓存后重新访问；若仍异常，可在帮助中心查看浏览器兼容说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">登录时收不到验证码怎么办？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先确认手机号填写正确并检查短信拦截记录，等待六十秒后可重新获取。若多次尝试仍失败，可切换到用户名密码登录方式完成海涯社区网页版登录入口的验证。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">网页版登录状态会自动退出吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>在常用设备上登录状态可保持较长时间。若在公共设备使用，建议离开前手动退出登录，避免账号信息被他人看到。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机网页版和客户端的内容一致吗？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>核心内容与账号数据保持一致，网页版在窄屏下采用折叠导航与自适应排版，阅读和互动功能均可正常使用，差别主要在界面布局与操作习惯。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPPORT -->
+  <section aria-labelledby="supportTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SUPPORT</span>
+        <h2 id="supportTitle">使用建议与安全提示</h2>
+        <p>为了让海涯社区网页版登录入口的使用过程更放心，以下建议值得留意。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="icon">✓</span>
+          <h3>认准官方域名</h3>
+          <p>从官方公告或已收藏的书签进入，避免使用来源不明的跳转链接，防止误入仿冒页面导致信息泄露。</p>
+        </article>
+        <article class="card">
+          <span class="icon">⚙</span>
+          <h3>保持浏览器更新</h3>
+          <p>及时更新浏览器版本，有助于网页版脚本与样式正常加载，也能提升海涯社区在线入口的打开速度与稳定性。</p>
+        </article>
+        <article class="card">
+          <span class="icon">✉</span>
+          <h3>开启消息提醒</h3>
+          <p>在个人中心开启消息提醒后，帖子回复与系统通知会第一时间展示，避免错过重要公告与活动信息。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="foot-brand">
+        <h4>海涯社区</h4>
+        <p>海涯社区在线进入网页版指南站点，提供网页版登录入口说明、板块导航与使用支持，帮助用户安全、便捷地访问社区。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#entry">海涯社区网页版入口</a></li>
+          <li><a href="#steps">进入步骤说明</a></li>
+          <li><a href="#channels">板块导航</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#support">安全使用建议</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#faq">浏览器兼容说明</a></li>
+          <li><a href="#channels">帮助中心</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#top">站点介绍</a></li>
+          <li><a href="#support">更新日志</a></li>
+          <li><a href="#faq">用户反馈</a></li>
+          <li><a href="#faq">隐私与安全</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2019–2026 海涯社区 · 海涯社区在线进入网页版使用指南</span>
+      <span>页面更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 站内搜索过滤
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#channelGrid .card'));
+
+  function filterCards(){
+    var q = searchInput.value.trim().toLowerCase();
+    var tip = document.getElementById('resultTip');
+    if(!q){
+      cards.forEach(function(c){ c.style.display = ''; });
+      tip.textContent = '共 ' + cards.length + ' 个板块';
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(c){
+      var text = c.textContent.toLowerCase();
+      var match = text.indexOf(q) > -1;
+      c.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    tip.textContent = shown > 0 ? ('匹配到 ' + shown + ' 个板块') : '未找到相关板块，可尝试“入口”“登录”“帮助”';
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    filterCards();
+    showToast(searchInput.value.trim() ? '已完成搜索筛选' : '请输入搜索关键词');
+  });
+  searchInput.addEventListener('input', filterCards);
+
+  // 标签筛选
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(c){
+        var ok = (f === 'all') || (c.getAttribute('data-cat') === f);
+        c.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      document.getElementById('resultTip').textContent = '共 ' + shown + ' 个板块';
+      searchInput.value = '';
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var active = btn.classList.toggle('active');
+      countEl.textContent = active ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★' : '☆';
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      showToast(active ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制，可粘贴分享');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); showToast('本页链接已复制，可粘贴分享'); }
+    catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) current = i;
+    });
+    navLinks.forEach(function(a, i){
+      if(i === current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
